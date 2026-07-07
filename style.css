@@ -1,0 +1,399 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+   background-color: #fff;
+   
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu a {
+    color: #aaa;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.menu a:hover {
+    color: #fff;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile img {
+    border-radius: 50%;
+}
+
+
+.hero {
+    min-height: 80vh;
+    background: url("istockphoto-1442849073-612x612.jpg")
+    center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.hero-box {
+    
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero-box h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero-box button {
+    background: #7b5cff;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.search-box {
+    background: #fff;
+    color: #000;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    padding: 15px;
+    gap: 20px;
+}
+
+.search-box .item small {
+    color: #888;
+    font-size: 12px;
+}
+
+.search-box .item p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.search-btn {
+    background: #7b5cff;
+    border: none;
+    color: white;
+    padding: 12px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 60px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 60px;
+}
+
+.view-all {
+    color: #6c63ff;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+
+.destinations-grid {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; 
+    margin-top: 60px;
+}
+
+.dest-card {
+    min-width: 150px;
+    flex: 1;
+}
+
+.dest-card img {
+    width: 100%;
+    border-radius: 15px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.dest-card h3 {
+    font-size: 14px;
+    margin: 10px 0 2px 0;
+}
+
+.dest-card p {
+    font-size: 12px;
+    color: #888;
+    margin: 0;
+}
+
+
+.hotels-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.hotel-card img {
+    width: 100%;
+    border-radius: 20px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.hotel-card h3 {
+    font-size: 15px;
+    margin: 15px 0 5px 0;
+    line-height: 1.2;
+}
+
+.location {
+    font-size: 12px;
+    color: #888;
+    margin: 5px 0;
+}
+
+.rating {
+    color: #ffb400;
+    font-size: 14px;
+}
+
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.tip-card {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.tip-card img {
+    width: 316px;
+    height: 380px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.tip-content h3 {
+    display: flex;
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.tip-content p {
+    color: #666;
+    width:316px ;
+    margin-block: 100px;
+    margin-top: 75px
+}
+
+.tip-card1 img{
+    border-radius: 24px;
+    height: 380px;
+    width: 316px;
+    display: flex;
+}
+
+
+.tip-content1 h3 {
+    display: flex;
+    margin-top: 0;
+    font-size: 18px;
+}
+
+
+.tip-card1 {
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.tip-card1 p{
+    margin-top: 16px;
+}
+
+.section-header1{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 50px;
+}
+
+
+.tip-card2 img{
+    border-radius: 24px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.tip-content2 h3 {
+    display: flex;
+    margin-top: 0;
+    font-size: 18px;
+}
+
+
+.tip-card2 {
+   width: 40%;
+   height: 500px;
+}
+
+
+.section-header2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+.btn {
+    color: #6c63ff;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: #fff;
+}
+.section-title2 {
+margin-left: 100px;
+}
+
+.section-header-box{
+    width: 40%;
+}
+.section-header-box p {
+    margin-top:30px ;
+    line-height:32px ;
+    margin-left: 100px;
+    color: #5B5B5B;
+}
+.btn {
+    margin-top: 30px;
+    margin-left: 100px;
+}
+footer{
+    background-color: #F9F9F9;
+}
+.p {
+    color: #888;
+    height: 40px;
+    width: 354.5px;
+}
+
+footer nav {
+    display: flex;
+    gap: 64px;
+}
+
+footer ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.ft{
+    display: flex;
+    gap: 64px;
+}
+.p {
+    margin-top: 24px;
+    margin-bottom: 34px;
+}
+.rism {
+    margin-top: 100px;                  
+}
+.li1 {
+     margin-top: 100px; 
+ color: #000;
+}
+.li2 {
+     margin-top: 100px;
+  color: #000;
+}
+.li3 {
+     margin-top: 100px;  
+color: #000;
+}
+.box5{
+    margin-top: 100px;
+   
+}
+.ul {
+color: #979797;
+}
+
+.em2 {
+   color: #888; 
+}
+.box6 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.div {
+    background-color: #7b5cff;
+    border-radius: 5px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+}
+
+
+
+
+
